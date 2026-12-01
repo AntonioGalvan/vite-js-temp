@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Nueva solicitud · Reporta</title>
+    <link rel="stylesheet" href="/src/css/solicitud-form.css" />
+</head>
+
+<body data-seccion="solicitudes">
+    <include src="header.html"></include>
+
+    <main>
+        <a class="volver" href="solicitudes.html">← Volver a mis solicitudes</a>
+
+        <div class="tarjeta contenido-form">
+            <h1 id="titulo-form">Nueva solicitud</h1>
+            <p class="subtitulo">Cuéntanos qué servicio necesitas.</p>
+
+            <form class="formulario" id="form-solicitud">
+                <label>
+                    Tipo de servicio
+                    <select name="tipo" required>
+                        <option value="">Selecciona un servicio</option>
+                        <option>Pipa de agua</option>
+                        <option>Revisión de medidor</option>
+                        <option>Reparación de fuga</option>
+                        <option>Otro</option>
+                    </select>
+                </label>
+
+                <label>
+                    Descripción
+                    <textarea name="descripcion" rows="4" placeholder="¿Qué necesitas y en dónde?" required></textarea>
+                </label>
+
+                <p class="error" id="error-solicitud" hidden></p>
+
+                <div class="acciones">
+                    <button class="boton" type="submit">Guardar</button>
+                    <a class="boton boton-secundario" href="solicitudes.html">Cancelar</a>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <include src="footer.html"></include>
+
+    <script type="module" src="/src/js/solicitud-form.js"></script>
+</body>
+
+</html>

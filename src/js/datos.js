@@ -27,3 +27,23 @@ export async function actualizarReporte(id, datos) {
 export async function eliminarReporte(id) {
     return api.delete(`/api/reportes/${id}`)
 }
+
+export async function obtenerSolicitudes() {
+    return api.get('/api/solicitudes')
+}
+
+export async function obtenerSolicitud(id) {
+    return api.get(`/api/solicitudes/${id}`)
+}
+
+export async function crearSolicitud(datos) {
+    return api.post('/api/solicitudes', datos)
+}
+
+export async function actualizarSolicitud(id, datos) {
+    return api.put(`/api/solicitudes/${id}`, datos)
+}
+
+export async function eliminarSolicitud(id) {
+    return api.delete(`/api/solicitudes/${id}`)
+}

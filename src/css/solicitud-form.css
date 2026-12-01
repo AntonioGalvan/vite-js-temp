@@ -1,0 +1,16 @@
+@import './global.css';
+
+.contenido-form {
+    max-width: 720px;
+    padding: 2rem;
+}
+
+.formulario {
+    margin-top: 1.5rem;
+}
+
+.acciones {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 0.4rem;
+}

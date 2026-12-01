@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Mis solicitudes · Reporta</title>
+    <link rel="stylesheet" href="/src/css/solicitudes.css" />
+</head>
+
+<body data-seccion="solicitudes">
+    <include src="header.html"></include>
+
+    <main>
+        <div class="titulo-pagina">
+            <div>
+                <h1>Mis solicitudes</h1>
+                <p class="subtitulo">Los servicios que has pedido. Solo tú puedes verlos.</p>
+            </div>
+            <a class="boton" href="solicitud-form.html">Nueva solicitud</a>
+        </div>
+
+        <div class="tarjeta">
+            <p class="mensaje" id="mensaje-solicitudes">Cargando solicitudes...</p>
+
+            <table class="tabla" id="tabla-solicitudes" hidden>
+                <thead>
+                    <tr>
+                        <th scope="col">Tipo</th>
+                        <th scope="col">Descripción</th>
+                        <th scope="col">Fecha</th>
+                        <th scope="col"><span class="sr-only">Acciones</span></th>
+                    </tr>
+                </thead>
+                <tbody id="body-solicitudes"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <include src="footer.html"></include>
+
+    <script type="module" src="/src/js/solicitudes.js"></script>
+</body>
+
+</html>
